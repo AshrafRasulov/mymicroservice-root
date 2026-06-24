@@ -1,0 +1,12 @@
+[submodule "auth-service"]
+	path = auth-service
+	url = https://github.com/AshrafRasulov/auth-service.git
+[submodule "messages-service"]
+	path = messages-service
+	url = https://github.com/AshrafRasulov/messages-service.git
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/AshrafRasulov/api-gateway.git
+[submodule "mymicroservice-discovery"]
+	path = mymicroservice-discovery
+	url = https://github.com/AshrafRasulov/mymicroservice-discovery
